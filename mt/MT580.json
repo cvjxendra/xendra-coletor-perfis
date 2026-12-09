@@ -1,0 +1,2109 @@
+{
+    "code": "MT580",
+    "name": "Guilherme Disegna",
+    "description": "Guilherme Disegna - Sequencial",
+    "versao": 1,
+    "createdDate": 1796831455197,
+    "updatedDate": 1796832093773,
+    "expirationDate": null,
+    "configuration": {
+        "area": 0.0,
+        "pontos": {
+            "analisar": "VERIFICAR_INVALIDOS",
+            "distanciaLimiteEmKm": 2.0
+        },
+        "categoria": {
+            "cf": "REMANESCENTE",
+            "editar": true,
+            "validarComCAP": true,
+            "entrada": "NUMERICA_COM_CORES"
+        },
+        "especie": {
+            "editar": true,
+            "idReflorestamento": 0,
+            "proibidas": []
+        },
+        "portaSementes": {
+            "contar": true,
+            "calcularIdeal": false
+        },
+        "levantamento": "NORMAL",
+        "numeracao": "SEQUENCIAL",
+        "tipoDeCoordenada": "UTM",
+        "gpsObrigatorio": true,
+        "protecao": {
+            "timeBomb": 0,
+            "campoErradoAltura": false,
+            "coordenadaCerta": true
+        }
+    },
+    "especies": [
+        {
+            "especieId": 1,
+            "vulgar": "Amescla",
+            "cientifico": "Trattinnickia burseraefolia (Mart.) Willd."
+        },
+        {
+            "especieId": 2,
+            "vulgar": "AMARELINHO",
+            "cientifico": "Bagassa guianensis"
+        },
+        {
+            "especieId": 3,
+            "vulgar": "Angelim-saia",
+            "cientifico": "Parkia pendula (Willd.) Benth. ex Walp."
+        },
+        {
+            "especieId": 4,
+            "vulgar": "Cambará",
+            "cientifico": "Qualea paraensis"
+        },
+        {
+            "especieId": 5,
+            "vulgar": "Canelão",
+            "cientifico": "Ocotea neesiana"
+        },
+        {
+            "especieId": 6,
+            "vulgar": "CANELINHA",
+            "cientifico": ""
+        },
+        {
+            "especieId": 7,
+            "vulgar": "Catanudo",
+            "cientifico": "Micropholis venulosa"
+        },
+        {
+            "especieId": 8,
+            "vulgar": "Cedrinho",
+            "cientifico": "Erisma uncinatum Warm."
+        },
+        {
+            "especieId": 9,
+            "vulgar": "CEDRO AMAZONAS",
+            "cientifico": "Cedrelinga catenaeformis"
+        },
+        {
+            "especieId": 10,
+            "vulgar": "CEGA CORRENTE",
+            "cientifico": "Vantanea sp"
+        },
+        {
+            "especieId": 11,
+            "vulgar": "Guanandi",
+            "cientifico": "Calophyllum brasiliense Cambess."
+        },
+        {
+            "especieId": 12,
+            "vulgar": "Jambo-do-mato",
+            "cientifico": "Calyptranthes lucida Mart. ex DC. var. lucida"
+        },
+        {
+            "especieId": 13,
+            "vulgar": "Leiteiro",
+            "cientifico": "Brosimum lactescens (S.Moore) C.C.Berg"
+        },
+        {
+            "especieId": 14,
+            "vulgar": "Mandiocão",
+            "cientifico": "Didymopanax morototoni"
+        },
+        {
+            "especieId": 15,
+            "vulgar": "MORCEGUEIRA",
+            "cientifico": "Trattinnickia sp"
+        },
+        {
+            "especieId": 16,
+            "vulgar": "CASTANHA",
+            "cientifico": "Bertholletia excelsa"
+        },
+        {
+            "especieId": 17,
+            "vulgar": "Pente-de-macaco",
+            "cientifico": "Apeiba tibourbou Aubl."
+        },
+        {
+            "especieId": 18,
+            "vulgar": "PINHO CUIABANO",
+            "cientifico": "Schizolobium sp"
+        },
+        {
+            "especieId": 19,
+            "vulgar": "Pindaíba",
+            "cientifico": "Xylopia aromatica (Lam.) Mart."
+        },
+        {
+            "especieId": 20,
+            "vulgar": "DESCONHECIDA",
+            "cientifico": "N.I"
+        },
+        {
+            "especieId": 21,
+            "vulgar": "LARANJINHA",
+            "cientifico": "Sloanea sp"
+        },
+        {
+            "especieId": 22,
+            "vulgar": "Itaúba",
+            "cientifico": "Mezilaurus itauba"
+        },
+        {
+            "especieId": 23,
+            "vulgar": "CANELA CUTIA",
+            "cientifico": "Ocotea sp"
+        },
+        {
+            "especieId": 24,
+            "vulgar": "FEL DE PACA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 25,
+            "vulgar": "Angelim-pedra",
+            "cientifico": "Hymenolobium pulcherrimum Ducke"
+        },
+        {
+            "especieId": 26,
+            "vulgar": "Sucupira",
+            "cientifico": "Bowdichia nitida Spruce"
+        },
+        {
+            "especieId": 27,
+            "vulgar": "Pitomba",
+            "cientifico": "Talisia esculenta (A.St.-Hil.) Radlk."
+        },
+        {
+            "especieId": 28,
+            "vulgar": "Champanhe",
+            "cientifico": "Dipteryx odorata"
+        },
+        {
+            "especieId": 29,
+            "vulgar": "CORACAO DE NEGO",
+            "cientifico": "Zollernia paraensis"
+        },
+        {
+            "especieId": 30,
+            "vulgar": "Maçaranduba",
+            "cientifico": "Manilkara excelsa (Ducke) Standl."
+        },
+        {
+            "especieId": 31,
+            "vulgar": "ANGICO BRANCO",
+            "cientifico": "Anadenanthera sp"
+        },
+        {
+            "especieId": 32,
+            "vulgar": "Copaíba",
+            "cientifico": "Copaifera langsdorffii Desf."
+        },
+        {
+            "especieId": 33,
+            "vulgar": "Guarantã",
+            "cientifico": "Esenbeckia grandiflora Mart."
+        },
+        {
+            "especieId": 34,
+            "vulgar": "MARMELADA BRANCA",
+            "cientifico": "Erythroxylum sp"
+        },
+        {
+            "especieId": 35,
+            "vulgar": "SERINGUEIRA",
+            "cientifico": "Hevea brasiliensis"
+        },
+        {
+            "especieId": 36,
+            "vulgar": "Garapeira",
+            "cientifico": "Apuleia leiocarpa"
+        },
+        {
+            "especieId": 37,
+            "vulgar": "AMOREIRA",
+            "cientifico": "Chlorophora tinctoria"
+        },
+        {
+            "especieId": 38,
+            "vulgar": "QUINA",
+            "cientifico": "Coutarea sp"
+        },
+        {
+            "especieId": 39,
+            "vulgar": "EMBAUBA",
+            "cientifico": "Cecropia paraensis Huber"
+        },
+        {
+            "especieId": 40,
+            "vulgar": "PAU VINHO",
+            "cientifico": "Peltogyne sp"
+        },
+        {
+            "especieId": 41,
+            "vulgar": "AROEIRA",
+            "cientifico": "Astronium sp"
+        },
+        {
+            "especieId": 42,
+            "vulgar": "MELANCIEIRO",
+            "cientifico": "Alexa grandiflora Ducke"
+        },
+        {
+            "especieId": 43,
+            "vulgar": "GONCALEIRO",
+            "cientifico": "Astronium sp"
+        },
+        {
+            "especieId": 44,
+            "vulgar": "CHUMBINHO",
+            "cientifico": "Miconia sp"
+        },
+        {
+            "especieId": 45,
+            "vulgar": "Canela",
+            "cientifico": "Nectandra cuspidata Nees"
+        },
+        {
+            "especieId": 46,
+            "vulgar": "PEQUIÁ",
+            "cientifico": "Caryocar vilosum"
+        },
+        {
+            "especieId": 47,
+            "vulgar": "GOIABEIRA",
+            "cientifico": "Campomanesia sp"
+        },
+        {
+            "especieId": 48,
+            "vulgar": "BRANQUILHO",
+            "cientifico": ""
+        },
+        {
+            "especieId": 49,
+            "vulgar": "CUMBARU",
+            "cientifico": "Dipteryx sp"
+        },
+        {
+            "especieId": 50,
+            "vulgar": "Angelim",
+            "cientifico": "Dinizia excelsa Ducke"
+        },
+        {
+            "especieId": 51,
+            "vulgar": "JOÃO MOLE",
+            "cientifico": "Ochroma sp"
+        },
+        {
+            "especieId": 52,
+            "vulgar": "IMBIRUCU",
+            "cientifico": "Bombax sp"
+        },
+        {
+            "especieId": 53,
+            "vulgar": "Ingá",
+            "cientifico": "Inga marginata"
+        },
+        {
+            "especieId": 54,
+            "vulgar": "PATA DE VACA",
+            "cientifico": "Bauhinia sp"
+        },
+        {
+            "especieId": 55,
+            "vulgar": "JACARANDA",
+            "cientifico": "Dalbergia spruceana"
+        },
+        {
+            "especieId": 56,
+            "vulgar": "JUSTA CONTA",
+            "cientifico": "Sclerolobium paniculatum"
+        },
+        {
+            "especieId": 57,
+            "vulgar": "AMENDOIM",
+            "cientifico": "Peltogyne sp"
+        },
+        {
+            "especieId": 58,
+            "vulgar": "Peroba-poca",
+            "cientifico": "Aspidosperma multiflorum A.DC."
+        },
+        {
+            "especieId": 59,
+            "vulgar": "PEROBA AMAZONENSE",
+            "cientifico": "Aspidosperma sp"
+        },
+        {
+            "especieId": 60,
+            "vulgar": "CEDRO ROSA",
+            "cientifico": "Cedrela odorata"
+        },
+        {
+            "especieId": 61,
+            "vulgar": "LOURO BRANCO",
+            "cientifico": "Cordia sp"
+        },
+        {
+            "especieId": 62,
+            "vulgar": "LOURO PRETO",
+            "cientifico": "Cordia gerascanthus"
+        },
+        {
+            "especieId": 63,
+            "vulgar": "GENIPAPO",
+            "cientifico": "Genipa americana"
+        },
+        {
+            "especieId": 64,
+            "vulgar": "CAIXETA",
+            "cientifico": "Simarouba amara"
+        },
+        {
+            "especieId": 65,
+            "vulgar": "JEQUITIBA",
+            "cientifico": "Cariniana rubra Gardner ex Miers"
+        },
+        {
+            "especieId": 66,
+            "vulgar": "GUARITA",
+            "cientifico": "Astronium lecointei"
+        },
+        {
+            "especieId": 67,
+            "vulgar": "MONJOLO",
+            "cientifico": "Enterolobium monjollo"
+        },
+        {
+            "especieId": 68,
+            "vulgar": "JARACATIA",
+            "cientifico": "Jaracatia sp"
+        },
+        {
+            "especieId": 69,
+            "vulgar": "BEROLO",
+            "cientifico": "Jacaranda copaia"
+        },
+        {
+            "especieId": 70,
+            "vulgar": "PEROBA MICA",
+            "cientifico": "Aspidosperma macrocarpon"
+        },
+        {
+            "especieId": 71,
+            "vulgar": "Farinha seca",
+            "cientifico": "Albizia niopoides"
+        },
+        {
+            "especieId": 72,
+            "vulgar": "Figueira",
+            "cientifico": "Ficus albert-smithii Standl."
+        },
+        {
+            "especieId": 73,
+            "vulgar": "Jutaí-pororoca",
+            "cientifico": "Dialium guianense (Aubl.) Sandwith"
+        },
+        {
+            "especieId": 74,
+            "vulgar": "ARICA",
+            "cientifico": "Physocalina scaberrina"
+        },
+        {
+            "especieId": 75,
+            "vulgar": "Angico",
+            "cientifico": "Anadenanthera peregrina (L.) Speg."
+        },
+        {
+            "especieId": 76,
+            "vulgar": "Ipê",
+            "cientifico": "Tabebuia serratifolia (Vahl) Nichols."
+        },
+        {
+            "especieId": 77,
+            "vulgar": "CAMBARA DURO",
+            "cientifico": "Vochysia sp"
+        },
+        {
+            "especieId": 78,
+            "vulgar": "ESCORREGA MACACO",
+            "cientifico": "Capirona huberiana"
+        },
+        {
+            "especieId": 79,
+            "vulgar": "FAVELA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 80,
+            "vulgar": "Jatobá",
+            "cientifico": "Hymenaea courbaril"
+        },
+        {
+            "especieId": 81,
+            "vulgar": "MARINHEIRO",
+            "cientifico": "Guarea sp"
+        },
+        {
+            "especieId": 82,
+            "vulgar": "ANGELIM AMARGOSO",
+            "cientifico": "Vatairea sericea Ducke"
+        },
+        {
+            "especieId": 83,
+            "vulgar": "FAVEIRA",
+            "cientifico": "Enterolobium sp"
+        },
+        {
+            "especieId": 84,
+            "vulgar": "ANGELIM BRANCO",
+            "cientifico": "Pithecellobium sp"
+        },
+        {
+            "especieId": 85,
+            "vulgar": "Cupiúba",
+            "cientifico": "Goupia glabra"
+        },
+        {
+            "especieId": 86,
+            "vulgar": "MATA GURI",
+            "cientifico": "Moronobea sp"
+        },
+        {
+            "especieId": 87,
+            "vulgar": "MAMICA DE PORCA",
+            "cientifico": "Fagara sp"
+        },
+        {
+            "especieId": 88,
+            "vulgar": "Cajueiro",
+            "cientifico": "Anacardium giganteum Hanck ex Engl."
+        },
+        {
+            "especieId": 89,
+            "vulgar": "VICK",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 90,
+            "vulgar": "EMBIREIRA",
+            "cientifico": "Xylopia sp"
+        },
+        {
+            "especieId": 91,
+            "vulgar": "Vermelhinho",
+            "cientifico": "Humiria balsamifera"
+        },
+        {
+            "especieId": 92,
+            "vulgar": "GUATAMBU",
+            "cientifico": "Combretum sp"
+        },
+        {
+            "especieId": 93,
+            "vulgar": "Pateiro",
+            "cientifico": "Sloanea robusta Uittien"
+        },
+        {
+            "especieId": 94,
+            "vulgar": "ESCOVA DE MACACO",
+            "cientifico": "Apeiba sp"
+        },
+        {
+            "especieId": 95,
+            "vulgar": "Merindiba",
+            "cientifico": "Terminalia tetraphylla (Aubl.) Gere & Boatwr."
+        },
+        {
+            "especieId": 96,
+            "vulgar": "BICO DE PATO",
+            "cientifico": "Machaerium sp"
+        },
+        {
+            "especieId": 97,
+            "vulgar": "CARVOEIRO",
+            "cientifico": "Callisthene sp."
+        },
+        {
+            "especieId": 98,
+            "vulgar": "Marmelada",
+            "cientifico": "Amaioua guianensis Aubl."
+        },
+        {
+            "especieId": 99,
+            "vulgar": "CASQUEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 100,
+            "vulgar": "MOGNO",
+            "cientifico": "Swietenia macrophylla"
+        },
+        {
+            "especieId": 101,
+            "vulgar": "ASSOVEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 102,
+            "vulgar": "FEIJAO CRU",
+            "cientifico": "Lonchocarpus sp"
+        },
+        {
+            "especieId": 103,
+            "vulgar": "SOMANEIRA",
+            "cientifico": "Byrsonima sp"
+        },
+        {
+            "especieId": 104,
+            "vulgar": "FORMIGUEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 105,
+            "vulgar": "Caroba",
+            "cientifico": "Jacaranda copaia (Aubl.) D.Don"
+        },
+        {
+            "especieId": 106,
+            "vulgar": "FOLHA DE SERRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 107,
+            "vulgar": "IBIREMA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 108,
+            "vulgar": "TAMBORIL",
+            "cientifico": "Enterolobium contortisiliquum"
+        },
+        {
+            "especieId": 109,
+            "vulgar": "BIRIIBA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 110,
+            "vulgar": "CASCO DE BURRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 111,
+            "vulgar": "BARRIGUDA",
+            "cientifico": "Bombax sp"
+        },
+        {
+            "especieId": 112,
+            "vulgar": "CAMASSARI",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 113,
+            "vulgar": "OSSO DE BURRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 114,
+            "vulgar": "João duro",
+            "cientifico": "Dipteryx alata"
+        },
+        {
+            "especieId": 115,
+            "vulgar": "URANDI",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 116,
+            "vulgar": "CEREJEIRA",
+            "cientifico": "Torresea acreana"
+        },
+        {
+            "especieId": 117,
+            "vulgar": "ORELHA DE NEGO",
+            "cientifico": "Enterolobium sp"
+        },
+        {
+            "especieId": 118,
+            "vulgar": "PEROBA D'AGUA",
+            "cientifico": "Aspidosperma sp"
+        },
+        {
+            "especieId": 119,
+            "vulgar": "PITANGA",
+            "cientifico": "Talisia sp"
+        },
+        {
+            "especieId": 120,
+            "vulgar": "TARUMARANA",
+            "cientifico": "Terminalia sp"
+        },
+        {
+            "especieId": 121,
+            "vulgar": "TINGE CUIA",
+            "cientifico": "Aspidosperma sp"
+        },
+        {
+            "especieId": 122,
+            "vulgar": "PAU TABUINHA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 123,
+            "vulgar": "GARIROBA",
+            "cientifico": "Cocos cosmosa"
+        },
+        {
+            "especieId": 124,
+            "vulgar": "JACAREZINHO",
+            "cientifico": "Piptadenia sp"
+        },
+        {
+            "especieId": 125,
+            "vulgar": "Pau-dóleo",
+            "cientifico": "Copaifera reticulata Ducke"
+        },
+        {
+            "especieId": 126,
+            "vulgar": "Paineira",
+            "cientifico": "Ceiba speciosa (A.St.-Hil.) Gibbs & Semir."
+        },
+        {
+            "especieId": 127,
+            "vulgar": "BANANINHA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 128,
+            "vulgar": "BINGUEIRO",
+            "cientifico": "Cariniana sp"
+        },
+        {
+            "especieId": 129,
+            "vulgar": "VINHATICO",
+            "cientifico": "Platymenia sp"
+        },
+        {
+            "especieId": 130,
+            "vulgar": "BUCHEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 131,
+            "vulgar": "CANO DE PITO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 132,
+            "vulgar": "CARVAO BRANCO",
+            "cientifico": "Callisthene sp"
+        },
+        {
+            "especieId": 133,
+            "vulgar": "POROROCA",
+            "cientifico": "Rapanea sp"
+        },
+        {
+            "especieId": 134,
+            "vulgar": "FRUTA DE LOBO",
+            "cientifico": "Solanum excarpum"
+        },
+        {
+            "especieId": 135,
+            "vulgar": "Tachi",
+            "cientifico": "Tachigali vulgaris L.G. Silva & H. C. Lima"
+        },
+        {
+            "especieId": 136,
+            "vulgar": "PAU FERRO",
+            "cientifico": "Caesalpinea sp"
+        },
+        {
+            "especieId": 137,
+            "vulgar": "EMBIRA PRETA",
+            "cientifico": "Fusaea longifolia"
+        },
+        {
+            "especieId": 138,
+            "vulgar": "PAU D'ALHO",
+            "cientifico": "Gallesia sp"
+        },
+        {
+            "especieId": 139,
+            "vulgar": "CEBOLAO",
+            "cientifico": "Phytolaca sp"
+        },
+        {
+            "especieId": 140,
+            "vulgar": "PERDIZ",
+            "cientifico": "Simaruba sp"
+        },
+        {
+            "especieId": 141,
+            "vulgar": "SUMAUMA",
+            "cientifico": "Ceiba pentandra"
+        },
+        {
+            "especieId": 142,
+            "vulgar": "GAMELEIRA",
+            "cientifico": "Ficus gomelleira"
+        },
+        {
+            "especieId": 143,
+            "vulgar": "GUAICARA",
+            "cientifico": "Ferreirea sp"
+        },
+        {
+            "especieId": 144,
+            "vulgar": "JABORANDI",
+            "cientifico": "Policarpus jaborandi"
+        },
+        {
+            "especieId": 145,
+            "vulgar": "MANGUE",
+            "cientifico": "Styrax camporum"
+        },
+        {
+            "especieId": 146,
+            "vulgar": "LIMAOZINHO",
+            "cientifico": "Chlorophora sp"
+        },
+        {
+            "especieId": 147,
+            "vulgar": "BROAQUEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 148,
+            "vulgar": "SABOEIRO",
+            "cientifico": "Sapindus saponaria"
+        },
+        {
+            "especieId": 149,
+            "vulgar": "Mamoninha",
+            "cientifico": "Mabea pohliana Müll.Arg."
+        },
+        {
+            "especieId": 150,
+            "vulgar": "PEROBA DO CERRADO",
+            "cientifico": "Aspidosperma sp"
+        },
+        {
+            "especieId": 151,
+            "vulgar": "PERNA DE MOCA",
+            "cientifico": "Capirona sp"
+        },
+        {
+            "especieId": 152,
+            "vulgar": "CAXUA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 153,
+            "vulgar": "CAUCHO",
+            "cientifico": "Castilla sp"
+        },
+        {
+            "especieId": 154,
+            "vulgar": "Sorveira",
+            "cientifico": "Couma guianensis Aubl."
+        },
+        {
+            "especieId": 155,
+            "vulgar": "PENDURA SAIA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 156,
+            "vulgar": "MULATEIRA",
+            "cientifico": "Capirona sp"
+        },
+        {
+            "especieId": 157,
+            "vulgar": "Cafezinho",
+            "cientifico": "Rhamnidium elaeocarpum Reissek"
+        },
+        {
+            "especieId": 158,
+            "vulgar": "CANJARANA",
+            "cientifico": "Cabralea sp"
+        },
+        {
+            "especieId": 159,
+            "vulgar": "MARIA PRETA",
+            "cientifico": "Qualea sp"
+        },
+        {
+            "especieId": 160,
+            "vulgar": "PAU BRANCO",
+            "cientifico": "Calycophyllum sp"
+        },
+        {
+            "especieId": 161,
+            "vulgar": "FALSA CEREJEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 162,
+            "vulgar": "Louro",
+            "cientifico": "Cordia sellowiana Cham."
+        },
+        {
+            "especieId": 163,
+            "vulgar": "PAU TERRA",
+            "cientifico": "Qualea parviflora"
+        },
+        {
+            "especieId": 164,
+            "vulgar": "GENGELIM",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 165,
+            "vulgar": "PAU VIDRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 166,
+            "vulgar": "Sucupira-preta",
+            "cientifico": "Staminodianthus racemosus (Hoehne) D.B.O.S.Ca"
+        },
+        {
+            "especieId": 167,
+            "vulgar": "CAMISA FINA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 168,
+            "vulgar": "CATUABA",
+            "cientifico": "Anemopaegna sp"
+        },
+        {
+            "especieId": 169,
+            "vulgar": "GUAPEVA",
+            "cientifico": "Sideroxylon sp"
+        },
+        {
+            "especieId": 170,
+            "vulgar": "MAMOI",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 171,
+            "vulgar": "BURRA LEITEIRA",
+            "cientifico": "Sapium sp"
+        },
+        {
+            "especieId": 172,
+            "vulgar": "PAU D'ARCO",
+            "cientifico": "Tabebuia sp"
+        },
+        {
+            "especieId": 173,
+            "vulgar": "MULUNGU",
+            "cientifico": "Eritryna glauca"
+        },
+        {
+            "especieId": 174,
+            "vulgar": "INHARE",
+            "cientifico": "Brosimum sp"
+        },
+        {
+            "especieId": 175,
+            "vulgar": "Marfim",
+            "cientifico": "Agonandra brasiliensis Miers"
+        },
+        {
+            "especieId": 176,
+            "vulgar": "ARACA",
+            "cientifico": "Eugenia sp"
+        },
+        {
+            "especieId": 177,
+            "vulgar": "TRES FOLHAS",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 178,
+            "vulgar": "VASSOURINHA",
+            "cientifico": "Styrax sp"
+        },
+        {
+            "especieId": 179,
+            "vulgar": "CEDRO PARANA",
+            "cientifico": "Cedrelinga sp"
+        },
+        {
+            "especieId": 180,
+            "vulgar": "FREIJO",
+            "cientifico": "Cordia sp"
+        },
+        {
+            "especieId": 181,
+            "vulgar": "RESBALA MACACO",
+            "cientifico": "Capirona huberiana"
+        },
+        {
+            "especieId": 182,
+            "vulgar": "AMENDOIM BRANCO",
+            "cientifico": "Peltogyne sp"
+        },
+        {
+            "especieId": 183,
+            "vulgar": "Açoita-cavalo",
+            "cientifico": "Luehea paniculata Mart."
+        },
+        {
+            "especieId": 184,
+            "vulgar": "ROSINHA",
+            "cientifico": "Vochysia sp"
+        },
+        {
+            "especieId": 185,
+            "vulgar": "CARIJO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 186,
+            "vulgar": "BOLEIRO",
+            "cientifico": "Croton sp"
+        },
+        {
+            "especieId": 187,
+            "vulgar": "Murici",
+            "cientifico": "Byrsonima chrysophylla H.B.K."
+        },
+        {
+            "especieId": 188,
+            "vulgar": "XIXA",
+            "cientifico": "Sterculia chicha"
+        },
+        {
+            "especieId": 189,
+            "vulgar": "Carrapatinho",
+            "cientifico": "Casearia sylvestris Sw."
+        },
+        {
+            "especieId": 190,
+            "vulgar": "CABREUVA",
+            "cientifico": "Myrocarpus frondosus"
+        },
+        {
+            "especieId": 191,
+            "vulgar": "CAJAZEIRA",
+            "cientifico": "Spondias sp"
+        },
+        {
+            "especieId": 192,
+            "vulgar": "TENTO",
+            "cientifico": "Ormosia sp"
+        },
+        {
+            "especieId": 193,
+            "vulgar": "SAPUCAIA",
+            "cientifico": "Lecythis sp"
+        },
+        {
+            "especieId": 194,
+            "vulgar": "MATAMATA",
+            "cientifico": "Eschweilera sp"
+        },
+        {
+            "especieId": 195,
+            "vulgar": "PAU DE BALSA",
+            "cientifico": "Ochroma sp"
+        },
+        {
+            "especieId": 196,
+            "vulgar": "BALSAMO",
+            "cientifico": "Myroxylon sp"
+        },
+        {
+            "especieId": 198,
+            "vulgar": "FAVEIRA BOLACHA",
+            "cientifico": "Vatairea sp"
+        },
+        {
+            "especieId": 199,
+            "vulgar": "PAU SANTO",
+            "cientifico": "Kielmeyera sp"
+        },
+        {
+            "especieId": 200,
+            "vulgar": "SAMBAUVEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 201,
+            "vulgar": "PICUIBA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 202,
+            "vulgar": "Espeteiro",
+            "cientifico": "Casearia gossypiosperma Briq."
+        },
+        {
+            "especieId": 203,
+            "vulgar": "CEDRO DO RIO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 204,
+            "vulgar": "IMBIRUNA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 205,
+            "vulgar": "TIMBO",
+            "cientifico": "Magonia pubescens"
+        },
+        {
+            "especieId": 206,
+            "vulgar": "MANGABA BRAVA",
+            "cientifico": "Lafoensia jacari"
+        },
+        {
+            "especieId": 207,
+            "vulgar": "LIXEIRA",
+            "cientifico": "Curatella americana"
+        },
+        {
+            "especieId": 208,
+            "vulgar": "CARVAO VERMELHO",
+            "cientifico": "Diptychandra aurantiaca"
+        },
+        {
+            "especieId": 209,
+            "vulgar": "CAPITAO",
+            "cientifico": "Terminalia argentea"
+        },
+        {
+            "especieId": 210,
+            "vulgar": "PURURUCA",
+            "cientifico": "Nectandra sp"
+        },
+        {
+            "especieId": 211,
+            "vulgar": "VELUDO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 212,
+            "vulgar": "CABRITEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 213,
+            "vulgar": "PIUVA",
+            "cientifico": "Tabebuia sp"
+        },
+        {
+            "especieId": 214,
+            "vulgar": "MULHER POBRE",
+            "cientifico": "Jacaranda cuspidifolia"
+        },
+        {
+            "especieId": 215,
+            "vulgar": "PIXINGA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 216,
+            "vulgar": "CARNE DE VACA",
+            "cientifico": "Roupala sp"
+        },
+        {
+            "especieId": 217,
+            "vulgar": "PARATUDO",
+            "cientifico": "Tabebuia caraiba"
+        },
+        {
+            "especieId": 218,
+            "vulgar": "PAU DE BICHO",
+            "cientifico": "Terminalia sp"
+        },
+        {
+            "especieId": 219,
+            "vulgar": "BARBATIMAO",
+            "cientifico": "Stryphonodendron sp"
+        },
+        {
+            "especieId": 220,
+            "vulgar": "INGARANA",
+            "cientifico": "Pithecolobium racemosum"
+        },
+        {
+            "especieId": 221,
+            "vulgar": "FRUTA DE VEADO",
+            "cientifico": "Lucuma ramiflora"
+        },
+        {
+            "especieId": 222,
+            "vulgar": "CAPOTAO",
+            "cientifico": "Salvertia convallarieodora"
+        },
+        {
+            "especieId": 223,
+            "vulgar": "POMBEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 224,
+            "vulgar": "PAU DOCE",
+            "cientifico": "Vochysia rufa"
+        },
+        {
+            "especieId": 225,
+            "vulgar": "Araticum",
+            "cientifico": "Annona coriacea Mart."
+        },
+        {
+            "especieId": 226,
+            "vulgar": "ANGELICA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 227,
+            "vulgar": "ORVALHO",
+            "cientifico": "Eugenia sp"
+        },
+        {
+            "especieId": 228,
+            "vulgar": "ATEIRA",
+            "cientifico": "Annona sp"
+        },
+        {
+            "especieId": 229,
+            "vulgar": "CHICO MAGRO",
+            "cientifico": "Guozuma ulmifolia"
+        },
+        {
+            "especieId": 230,
+            "vulgar": "TAIUVA",
+            "cientifico": "Chlorophora sp"
+        },
+        {
+            "especieId": 231,
+            "vulgar": "PEROBA FALSA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 232,
+            "vulgar": "COROA DE FRADE",
+            "cientifico": "Melocactus sp"
+        },
+        {
+            "especieId": 233,
+            "vulgar": "ALECRIM",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 234,
+            "vulgar": "CEDRO ALAGOANO",
+            "cientifico": "Swietenia sp"
+        },
+        {
+            "especieId": 235,
+            "vulgar": "Sobre",
+            "cientifico": "Emmotum nitens (Benth.) Miers"
+        },
+        {
+            "especieId": 236,
+            "vulgar": "PASSARINHEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 237,
+            "vulgar": "XIMBUVA",
+            "cientifico": "Enterolobiun sp"
+        },
+        {
+            "especieId": 238,
+            "vulgar": "PALMEIRA NORTE/SUL",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 239,
+            "vulgar": "PEROBA ROSA",
+            "cientifico": "Aspidosperma ellipsocarpum"
+        },
+        {
+            "especieId": 240,
+            "vulgar": "JACAREEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 241,
+            "vulgar": "ENVIRA",
+            "cientifico": "Xylopia sp"
+        },
+        {
+            "especieId": 242,
+            "vulgar": "CARVALHO",
+            "cientifico": "Adenostephanus sp"
+        },
+        {
+            "especieId": 243,
+            "vulgar": "POMARANA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 244,
+            "vulgar": "PARACUUBA",
+            "cientifico": "Trichillia leicontei"
+        },
+        {
+            "especieId": 245,
+            "vulgar": "ABIORANA",
+            "cientifico": "Eremoluma sp"
+        },
+        {
+            "especieId": 246,
+            "vulgar": "CACAU",
+            "cientifico": "Theobroma cacao"
+        },
+        {
+            "especieId": 247,
+            "vulgar": "PAU MARFIM",
+            "cientifico": "Balfourodendron sp"
+        },
+        {
+            "especieId": 248,
+            "vulgar": "LEITEIRO AMARELO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 249,
+            "vulgar": "LEITEIRO VERMELHO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 250,
+            "vulgar": "PINHA BRAVA",
+            "cientifico": "Annona sp"
+        },
+        {
+            "especieId": 251,
+            "vulgar": "TAPIEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 252,
+            "vulgar": "IPE AMARELO",
+            "cientifico": "Tabebuia sp"
+        },
+        {
+            "especieId": 253,
+            "vulgar": "FRANGO ASSADO",
+            "cientifico": "Buchenavia sp"
+        },
+        {
+            "especieId": 254,
+            "vulgar": "CORTICEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 255,
+            "vulgar": "CACAU BRAVO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 256,
+            "vulgar": "BORRACHEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 257,
+            "vulgar": "ARRUDA BRAVA",
+            "cientifico": "Fagara sp"
+        },
+        {
+            "especieId": 258,
+            "vulgar": "PAU DE SAPO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 259,
+            "vulgar": "OLHO DE POMBA",
+            "cientifico": "Miconia alba"
+        },
+        {
+            "especieId": 260,
+            "vulgar": "PIMENTEIRA",
+            "cientifico": "Hirtella sp"
+        },
+        {
+            "especieId": 261,
+            "vulgar": "OLHO DE LOBO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 262,
+            "vulgar": "CALUNGA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 263,
+            "vulgar": "PAININHA",
+            "cientifico": "Pseudobombax sp"
+        },
+        {
+            "especieId": 264,
+            "vulgar": "PAU DE URUBU",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 265,
+            "vulgar": "SERRINHA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 266,
+            "vulgar": "PAU DE ARARA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 267,
+            "vulgar": "GUAJUVIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 268,
+            "vulgar": "CANELA DE VEADO",
+            "cientifico": "Ocotea sp"
+        },
+        {
+            "especieId": 269,
+            "vulgar": "FEIJAO BRAVO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 270,
+            "vulgar": "NOVATEIRO",
+            "cientifico": "Triplaris sp"
+        },
+        {
+            "especieId": 271,
+            "vulgar": "ESPINHEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 272,
+            "vulgar": "OLHO DE BOI",
+            "cientifico": "Diospyros hispida"
+        },
+        {
+            "especieId": 273,
+            "vulgar": "NEGO DURO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 274,
+            "vulgar": "CASCUDO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 275,
+            "vulgar": "CAMBARA AMARELO",
+            "cientifico": "Vochysia sp"
+        },
+        {
+            "especieId": 276,
+            "vulgar": "MANDUVI",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 277,
+            "vulgar": "PAU JACARE",
+            "cientifico": "Piptadenia sp"
+        },
+        {
+            "especieId": 278,
+            "vulgar": "MANGABEIRA",
+            "cientifico": "Hancornia sp"
+        },
+        {
+            "especieId": 279,
+            "vulgar": "ALGODOEIRO",
+            "cientifico": "Bombax sp"
+        },
+        {
+            "especieId": 280,
+            "vulgar": "QUEBRA FOICE",
+            "cientifico": "Calliandra sp"
+        },
+        {
+            "especieId": 281,
+            "vulgar": "CANELA DE EMA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 282,
+            "vulgar": "MANDIOQUEIRA",
+            "cientifico": "Qualea sp"
+        },
+        {
+            "especieId": 283,
+            "vulgar": "FORQUILHA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 284,
+            "vulgar": "Sucupira-branca",
+            "cientifico": "Bowdichia virgilioides Kunth"
+        },
+        {
+            "especieId": 285,
+            "vulgar": "CANJIQUINHA",
+            "cientifico": "Byrsonima sp"
+        },
+        {
+            "especieId": 286,
+            "vulgar": "CAMBOATA",
+            "cientifico": "Matayba sp"
+        },
+        {
+            "especieId": 287,
+            "vulgar": "TACO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 288,
+            "vulgar": "COPIUBA/PER. BOSTA",
+            "cientifico": "Goupia glabra"
+        },
+        {
+            "especieId": 289,
+            "vulgar": "VAJAO",
+            "cientifico": "Parkia sp"
+        },
+        {
+            "especieId": 290,
+            "vulgar": "Perobinha",
+            "cientifico": "Aspidosperma sp"
+        },
+        {
+            "especieId": 291,
+            "vulgar": "PAU PEREIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 292,
+            "vulgar": "LOURO IMBE",
+            "cientifico": "Philodendron imbe"
+        },
+        {
+            "especieId": 293,
+            "vulgar": "IMBE",
+            "cientifico": "Philodendron imbe"
+        },
+        {
+            "especieId": 294,
+            "vulgar": "LOURO CANELA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 295,
+            "vulgar": "LOURO BOSTA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 296,
+            "vulgar": "ABOBRAO",
+            "cientifico": "Erythrina sp"
+        },
+        {
+            "especieId": 297,
+            "vulgar": "CANELA LOURA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 298,
+            "vulgar": "COQUEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 299,
+            "vulgar": "Pequiá",
+            "cientifico": "Caryocar edule Casar."
+        },
+        {
+            "especieId": 300,
+            "vulgar": "FORMIGUEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 301,
+            "vulgar": "TINGUI",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 302,
+            "vulgar": "FEIJAO CRU",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 303,
+            "vulgar": "PULEITO DE MACUCO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 304,
+            "vulgar": "GARIMPEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 305,
+            "vulgar": "CANELA AMARELA",
+            "cientifico": "Ocotea sp"
+        },
+        {
+            "especieId": 306,
+            "vulgar": "COXA DE MOCA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 307,
+            "vulgar": "PERCEVEJO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 308,
+            "vulgar": "MESCLA ARUEIRA",
+            "cientifico": "Protium sp"
+        },
+        {
+            "especieId": 309,
+            "vulgar": "ESTALADEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 310,
+            "vulgar": "GRAPIA",
+            "cientifico": "Apuleia sp"
+        },
+        {
+            "especieId": 311,
+            "vulgar": "CORREEIRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 312,
+            "vulgar": "JOAO BOBO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 313,
+            "vulgar": "IMBUZEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 314,
+            "vulgar": "Tarumã",
+            "cientifico": "Vitex orinocensis H.B.K."
+        },
+        {
+            "especieId": 315,
+            "vulgar": "FREIJO",
+            "cientifico": "Cordia goeldiana"
+        },
+        {
+            "especieId": 316,
+            "vulgar": "ARAPUTANGA",
+            "cientifico": "Swietenia macrophyilla"
+        },
+        {
+            "especieId": 317,
+            "vulgar": "ANGELIN ROSA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 318,
+            "vulgar": "Cambará rosa",
+            "cientifico": "Vochysia guianensis"
+        },
+        {
+            "especieId": 319,
+            "vulgar": "CAMBARA BRANCO",
+            "cientifico": "Vochysia sp"
+        },
+        {
+            "especieId": 320,
+            "vulgar": "PAU CORTICA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 321,
+            "vulgar": "RAJADINJO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 322,
+            "vulgar": "RONCADOR",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 323,
+            "vulgar": "PACIEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 324,
+            "vulgar": "PARINARUM",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 325,
+            "vulgar": "RUBIACEA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 326,
+            "vulgar": "PALITEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 327,
+            "vulgar": "IMBIRA BRANCA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 328,
+            "vulgar": "ALMACEGAR",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 329,
+            "vulgar": "CAROBAO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 330,
+            "vulgar": "CAJARANA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 334,
+            "vulgar": "CEDRO MARINHEIRO",
+            "cientifico": "Guarea sp"
+        },
+        {
+            "especieId": 339,
+            "vulgar": "ORELHA DE MACACO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 340,
+            "vulgar": "PARITI",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 341,
+            "vulgar": "OITICICA",
+            "cientifico": "Clarisia racemosa"
+        },
+        {
+            "especieId": 342,
+            "vulgar": "MARACATIARA",
+            "cientifico": "Astronium sp"
+        },
+        {
+            "especieId": 343,
+            "vulgar": "CAMBARA PRETO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 344,
+            "vulgar": "CAMBARA LIBRA",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 345,
+            "vulgar": "ANGELIN FAVEIRO",
+            "cientifico": "n.i."
+        },
+        {
+            "especieId": 347,
+            "vulgar": "Sucupira-amarela",
+            "cientifico": "Enterolobium schomburgkii (Benth.) Benth."
+        },
+        {
+            "especieId": 348,
+            "vulgar": "Marupá",
+            "cientifico": "Simarouba amara Aubl."
+        },
+        {
+            "especieId": 349,
+            "vulgar": "CACHIMBEIRO",
+            "cientifico": "Cariniana sp"
+        },
+        {
+            "especieId": 350,
+            "vulgar": "CUMARU",
+            "cientifico": "Dipteryx sp"
+        },
+        {
+            "especieId": 351,
+            "vulgar": "ANGELIM DOCE",
+            "cientifico": "Pithecellobium edwallii"
+        },
+        {
+            "especieId": 352,
+            "vulgar": "TAUARI",
+            "cientifico": "Couratari sp"
+        },
+        {
+            "especieId": 353,
+            "vulgar": "CURRUPICHÁ",
+            "cientifico": "Micropholis sp"
+        },
+        {
+            "especieId": 354,
+            "vulgar": "PARIRI",
+            "cientifico": "Pouteria pariry (Ducke) Baehni"
+        },
+        {
+            "especieId": 355,
+            "vulgar": "PAU PEIXE",
+            "cientifico": "Chrysophyllum sp"
+        },
+        {
+            "especieId": 356,
+            "vulgar": "ANGELIM FERRO",
+            "cientifico": "Dinizia excelsa"
+        },
+        {
+            "especieId": 357,
+            "vulgar": "CEDRÃO",
+            "cientifico": "Cedrelinga catenaeformis"
+        },
+        {
+            "especieId": 358,
+            "vulgar": "VINAGREIRO",
+            "cientifico": "Goupia glabra"
+        },
+        {
+            "especieId": 359,
+            "vulgar": "BAJÃO",
+            "cientifico": "Parkia sp"
+        },
+        {
+            "especieId": 360,
+            "vulgar": "GOIABÃO",
+            "cientifico": "Planchonella sp"
+        },
+        {
+            "especieId": 361,
+            "vulgar": "UCHI",
+            "cientifico": "Sacoglottis sp"
+        },
+        {
+            "especieId": 362,
+            "vulgar": "Abiu",
+            "cientifico": "Pouteria ramiflora (Mart.) Radlk."
+        },
+        {
+            "especieId": 363,
+            "vulgar": "LIMÃOZINHO",
+            "cientifico": "Glycydendron sp"
+        },
+        {
+            "especieId": 364,
+            "vulgar": "TATAJUBA",
+            "cientifico": "Bagassa guianensis"
+        },
+        {
+            "especieId": 365,
+            "vulgar": "GARROTE",
+            "cientifico": "Bagassa guianensis"
+        },
+        {
+            "especieId": 366,
+            "vulgar": "GUARIÚBA",
+            "cientifico": "Clarisia racemosa Ruiz & Pav."
+        },
+        {
+            "especieId": 367,
+            "vulgar": "QUARUBA ROSA",
+            "cientifico": "Vochysia sp"
+        },
+        {
+            "especieId": 368,
+            "vulgar": "FAVEIRA DURA",
+            "cientifico": "Enterolobium sp"
+        },
+        {
+            "especieId": 370,
+            "vulgar": "SUCUPIRA ROXA",
+            "cientifico": ""
+        },
+        {
+            "especieId": 371,
+            "vulgar": "TAMARINO",
+            "cientifico": ""
+        },
+        {
+            "especieId": 372,
+            "vulgar": "SUCUPIRA PARDA",
+            "cientifico": "Diplotropis sp"
+        },
+        {
+            "especieId": 373,
+            "vulgar": "ANGELIM TENTO",
+            "cientifico": "Ormosia flava"
+        },
+        {
+            "especieId": 374,
+            "vulgar": "TOCO",
+            "cientifico": ""
+        },
+        {
+            "especieId": 375,
+            "vulgar": "Angelim-macho",
+            "cientifico": "Hymenolobium heterocarpum"
+        },
+        {
+            "especieId": 376,
+            "vulgar": "VERMELHÃO",
+            "cientifico": "Hieronyma sp"
+        },
+        {
+            "especieId": 377,
+            "vulgar": "UMIRI",
+            "cientifico": "Humiria sp"
+        },
+        {
+            "especieId": 378,
+            "vulgar": "FOLHÃO",
+            "cientifico": "NÍ"
+        },
+        {
+            "especieId": 379,
+            "vulgar": "CARANDÁ",
+            "cientifico": ""
+        },
+        {
+            "especieId": 380,
+            "vulgar": "MOROTOTÓ",
+            "cientifico": "Didymopanax sp"
+        },
+        {
+            "especieId": 381,
+            "vulgar": "Abacateiro",
+            "cientifico": "Hieronima alchorneoides Allemão"
+        },
+        {
+            "especieId": 382,
+            "vulgar": "AMESCLA BRANCA",
+            "cientifico": ""
+        },
+        {
+            "especieId": 383,
+            "vulgar": "NI",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 384,
+            "vulgar": "ACÁCIA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 385,
+            "vulgar": "MAGOLEIRO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 386,
+            "vulgar": "PAU SANGISE",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 387,
+            "vulgar": "Algodãozinho",
+            "cientifico": "Brosimum gaudichaudii Trécul"
+        },
+        {
+            "especieId": 388,
+            "vulgar": "ANGELIM MANTEIGA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 389,
+            "vulgar": "CEDRO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 390,
+            "vulgar": "SANGREIRO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 391,
+            "vulgar": "CANELA FEDIDA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 392,
+            "vulgar": "BREU",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 393,
+            "vulgar": "JACARE",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 394,
+            "vulgar": "Pau-sangue",
+            "cientifico": "Terminalia glabrescens Mart."
+        },
+        {
+            "especieId": 395,
+            "vulgar": "CAMBIROÇU",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 396,
+            "vulgar": "MARINHEIRO BRANCO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 397,
+            "vulgar": "CAPEVA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 398,
+            "vulgar": "TAMARINDO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 399,
+            "vulgar": "PINTADINHO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 400,
+            "vulgar": "VASSOURÃO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 401,
+            "vulgar": "JANGADEIRO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 402,
+            "vulgar": "VAGINHA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 403,
+            "vulgar": "Maria-mole",
+            "cientifico": "Alchornea glandulosa Poepp. & Endl."
+        },
+        {
+            "especieId": 404,
+            "vulgar": "QUAPIQUARA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 405,
+            "vulgar": "PIMENTA DE M.",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 406,
+            "vulgar": "BAGUAÇU",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 407,
+            "vulgar": "Ata",
+            "cientifico": "Annona reticulata L."
+        },
+        {
+            "especieId": 408,
+            "vulgar": "Goiabinha",
+            "cientifico": "Bellucia grossularioides (L.) Triana"
+        },
+        {
+            "especieId": 409,
+            "vulgar": "MEIRINHO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 410,
+            "vulgar": "PINDAIBA BRANCA",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 411,
+            "vulgar": "GRUDENTO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 412,
+            "vulgar": "MANJOLEIRO",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 413,
+            "vulgar": "MICONIA",
+            "cientifico": "Miconia ferruginea"
+        },
+        {
+            "especieId": 414,
+            "vulgar": "Lacre",
+            "cientifico": "Vismia guianensis Pers."
+        },
+        {
+            "especieId": 415,
+            "vulgar": "Araracanga",
+            "cientifico": "Aspidosperma desmanthum Benth. ex Müll.Arg."
+        },
+        {
+            "especieId": 416,
+            "vulgar": "Macuqueiro",
+            "cientifico": "Guarea guidonia (L.) Sleumer"
+        },
+        {
+            "especieId": 417,
+            "vulgar": "Rabo-de-arara",
+            "cientifico": "Dimorphandra macrostachya Benth."
+        },
+        {
+            "especieId": 418,
+            "vulgar": "Azeitona",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 419,
+            "vulgar": "Falso Mate",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 420,
+            "vulgar": "Angelim Coco",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 421,
+            "vulgar": "Guatazero",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 422,
+            "vulgar": "Grão de Galo",
+            "cientifico": "NI"
+        },
+        {
+            "especieId": 423,
+            "vulgar": "Cega-machado",
+            "cientifico": "Physocalymma scaberrimum Pohl"
+        }
+    ],
+    "updateDescription": null,
+    "requiredAppVersion": null
+}
