@@ -2,9 +2,9 @@
     "code": "MT580",
     "name": "Guilherme Disegna",
     "description": "Guilherme Disegna - Sequencial",
-    "versao": 1,
+    "versao": 2,
     "createdDate": 1796831455197,
-    "updatedDate": 1796832093773,
+    "updatedDate": 1796914431759,
     "expirationDate": null,
     "configuration": {
         "area": 0.0,
@@ -14,9 +14,9 @@
         },
         "categoria": {
             "cf": "REMANESCENTE",
-            "editar": true,
+            "editar": false,
             "validarComCAP": true,
-            "entrada": "NUMERICA_COM_CORES"
+            "entrada": "OCULTA"
         },
         "especie": {
             "editar": true,
