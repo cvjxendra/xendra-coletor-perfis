@@ -2,9 +2,9 @@
     "code": "MT255",
     "name": "Ápice Florestal",
     "description": "Perfil para Ápice Florestal - Mato Grosso",
-    "versao": 1,
+    "versao": 2,
     "createdDate": 1760713546076,
-    "updatedDate": 1760713546076,
+    "updatedDate": 1797341584909,
     "expirationDate": null,
     "configuration": {
         "area": 0.0,
@@ -31,6 +31,7 @@
         "levantamento": "NORMAL",
         "numeracao": "SEQUENCIAL",
         "tipoDeCoordenada": "UTM",
+        "permitirPlaquetaRepetidaEntrePicadas": true,
         "protecao": {
             "timeBomb": 0,
             "campoErradoAltura": false,
