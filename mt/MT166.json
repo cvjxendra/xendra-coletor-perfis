@@ -2,9 +2,9 @@
     "code": "MT166",
     "name": "Mauro Matricardi e Adriane",
     "description": "Perfil para Mauro Matricardi e Adriane - Mato Grosso",
-    "versao": 1,
+    "versao": 2,
     "createdDate": 1788917824117,
-    "updatedDate": 1788917824117,
+    "updatedDate": 1797393562457,
     "expirationDate": null,
     "configuration": {
         "area": 0.0,
@@ -32,6 +32,7 @@
         "numeracao": "SEQUENCIAL",
         "tipoDeCoordenada": "UTM",
         "gpsObrigatorio": true,
+        "gnssFullTracking": true,
         "protecao": {
             "timeBomb": 0,
             "campoErradoAltura": false,
